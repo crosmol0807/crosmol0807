@@ -1,16 +1,36 @@
-## Hi there 👋
+ 🎀 ¡Holaaa! Soy Carolina💗
 
-<!--
-**crosmol0807/crosmol0807** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌷 **Estudiante de Desarrollo de Aplicaciones Web (DAW)**
 
-Here are some ideas to get you started:
+୨୧ ¡Bienvenido/a a mi perfil de GitHub! ୨୧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Estoy aprendiendo a programar, desarrollar páginas web y crear proyectos mientras descubro nuevas tecnologías. 🩷
+
+### 🎀 Sobre mí
+- 🌸 Estudiante de DAW.
+- 💻 Aprendiendo programación y desarrollo web.
+- 🧁 Me encanta aprender cosas nuevas.
+- 💗 Mejorando mis habilidades poco a poco.
+- 🦢 Siempre con ganas de crear nuevos proyectos.
+
+### 🩷 Tecnologías y herramientas
+- 🎀 Java
+- 🌷 HTML
+- 🩰 CSS
+- 💌 SQL
+- 🧸 Git y GitHub
+- 🪷 Visual Studio Code
+- 🌸 IntelliJ IDEA
+
+### 🧁 Mis proyectos
+Aquí encontrarás mis prácticas, ejercicios y proyectos de desarrollo web. 
+
+### 💌 Contacto
+- 🎀 GitHub: crosmol0807
+- 🌷 Email: crosmol0807@g.educaand.es
+
+---
+
+୨୧ 💗 *Learning, coding & creating my own little world.* 💗 ୨୧
+
+🌸 Gracias por visitar mi perfil 🌸
